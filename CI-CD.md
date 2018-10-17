@@ -7,7 +7,7 @@ As of now, every PR is tested on [Travis](https://travis-ci.org/eclipse-ee4j/jer
 ### New Experimental Jenkins
 Eclipse Foundation provided a [new Jenkins infrastructure](https://jenkins.eclipse.org/jersey/) backed by Openstack. Each job is running in a container managed by the Openstack instance.  Currently, it runs in an experimental mode as it is a new solution. The Eclipse Foundation agreed on installing needed Jenkins plugins on a [community request](https://bugs.eclipse.org/bugs/enter_bug.cgi). This infrastructure is important as it is planned to be the main CI/CD pipeline, where the PRs will eventually be tested. The nightly builds, and tck tests will run here and the release jobs will be here as well.
 
-### The Current Jenkins
-Eclipse Foundation provided a [Jenkins](https://ci.eclipse.org/jersey/) solution for Jersey, where any job needed by Jersey can be setup. This Jenkins is however a shared one, where the ports Jersey tests usually listen at can be already bound by a job executed for other Jakarta EE project.
+### The Old Jenkins
+Eclipse Foundation provided a [Jenkins](https://ci.eclipse.org/jersey/) solution for Jersey, where any job needed by Jersey can be setup. This Jenkins is however a shared one, where the ports Jersey tests usually listen at can be already bound by a job executed for other Jakarta EE project. This Jenkins instance is to be closed.
 
 
