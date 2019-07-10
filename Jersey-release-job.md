@@ -1,160 +1,49 @@
-Goal: Create a Jenkins job to publish project artifacts to OSSRH.
+Goal: Use existing Jenkins job to publish project artifacts to OSSRH.
 
-## Jenkins Environment Setup
+### Prerequisites
 
-It is not possible to directly setup Jenkins environment on jenkins.eclipse.org so most of the steps are done via requests in Eclipse Bugzilla.
+It is essential before release to check that Travis CI builds are passed OK (with tests). After that check public issues tracker to verify all issues and/or PRs labeled with the current release version are closed/resolved.
 
-Common requests for each EE4J project:
+### Release Job
 
-    Jenkins CI for given project
-    List of Jenkins plugins you need
-    GitHub repository access with write permissions (ssh, keys, ssh-agent)
-    OSSRH space for project and access permissions
-    GPG plugin setup
+Release job is located at Release Jenkins' tab (or All view). It consumes 5 parameters: 
 
-## Eclipse Request
+* **RELEASE_VERSION** (_string_) put release version here - like 2.29
+* **NEXT_VERSION** (_string_) new development version - with SNAPSHOT - to be put in next (after release) pom.xml files like 2.30-SNAPSHOT
+* **BRANCH** (_drop down_) -  branch from which release is being done. Usually master but for some reason may be any other
+* **DRY_RUN** (_checkbox_) - if checked - nothing is comited/published, after build all changes are rolled back
+* **OVERWRITE** (_checkbox_) - if checked - overwrites existing GitHub tags and branches (valid for open staging repositories as well)
 
-### New bug in Bugzilla:
+### Job's Execution 
 
-    Classification: Eclipse Foundation - Community bugs
-    Product: Community - Eclipse.org community services
-    Component: CI-Jenkins
-    Description: Your request (what should be installed or configured)
+Job runs with reduced output, so the log is almost empty. It takes approximately 1 hour for the job's run to finish. 
+When finished (and if no DRY_RUN is checked) the job does few things:
+* Git: 
+   - Creates a branch which is named as <RELEASE_VERSION>-BRANCH,
+   - Creates a tag which is named as <RELEASE_VERSION>,
+   - pom files in the <RELEASE_VERSION>-BRANCH are increased to the version from NEXT_VERSION
+* Maven staging:
+   - publishes artifacts to related staging
+   - staging gets closed (not released to central) after job is over  
+  
+### Post release actions
 
-It is convenient use this shortcut: https://bugs.eclipse.org/bugs/enter_bug.cgi?product=Community
+After build artifacts are in Maven's staging (not in Central), so there are few things which are required to be completed before releasing to Central:
+- The most important part is to publish bom/pom.xml to staging (afterwards) to central. There is a job for this which is called **Jersey-bom_release**. It consumes only one parameter presuming the main release job was finished OK. The parameter is **VERSION** which shall be exactly the same as **RELEASE_VERSION** from the **Jersey_release_pipeline** job.
+- the second thing to do is to publish bundles besides released artifacts. There are two jobs for that **Jersey-apidocs_bundle_release** and **Jersey-examples_bundle_release**. Both accept only one VERSION parameter similarly to the **Jersey-bom_release** job. One job shall be run after another. Order of jobs' runs is not important. 
 
-It is a good practice to put all the requests in a single bug to reduce bureaucracy as much as possible.
+After those steps are accomplished everything - Jersey artifacts, bom/pom.xml, bundles are in Maven staging.  
 
-# Release Job
-## Job Execution Environment
+### Moving to Central
 
-Jenkins job needs specific settings to get access to Java and Maven:
+As soon as every published artifact is ready to be promoted to central we can proceed with final steps to move everything to Central. First thing is to find out what to publish. Run **list-closed-stagings** job and take a look into its archived artifact which is called **closed_stagings.txt**. It is a text file which contains only Jersey's stagings ready to be promoted to Central. 
+When this is identified, run job **release-staging-to-central**. This requires two parameters (which shall be taken from **closed_stagings.txt** file):
+- STAGING_REPO_ID - id of repository to be promoted
+- STAGING_DESC - description of repository to be promoted
+There is one important thing about that job. It shall not be run for bom/pom.xml separately. It shall be only run for main Jersey release and bundles (3 runs in total) the 4th repository for bom/pom.xml will be promoted automatically with the main release. 
+Please note, that after jobs are finished (OK) there is some delay (usually for 1 - 1.5 hours) for artifacts and bundles to appear in Central. So, just wait, do not re-run job because it will cause failures of the job itself (promoted artifacts wont be affected). 
 
- `def   MVN_HOME='/opt/tools/apache-maven/latest'`
-    `def   HELP_PLUGIN='org.apache.maven.plugins:maven-help-plugin:2.1.1'`
-    `def   TARGET = 'deploy'`
-    `def   RELEASE_VERSION=''`
-    `def   NEXT_VERSION=''`
-    `def   RELEASE_TAG=''`
-    `def   OVERWRITE='false'`
-    `def   LOGIN='jerseyrobot'`
-    `def   PASSWORD=''`
-    `def   REPO='github.com/eclipse-ee4j/jersey.git'`
-### Input Parameters
+### Summary
 
-    **RELEASE_BRANCH**: Name of GitHub project branch to release. The most common value is master, but any other existing branch name may be used.
-
-    **DRY_RUN**: Do not publish artifacts. This checkbox skips maven deploy target and will not push tag and branch to GitHub.
+After all of those steps are successfully done the Jersey's release can be counted as done. Take a look into Central http://central.maven.org/maven2/org/glassfish/jersey/ to check if everything is on the place (after described delay). Shall be visible and ready to use by community.  
  
-## Release job stages
-### Fetch from git
-`git "https://${REPO}"`
-### Prepare environment
-` //# Check whether top level pom.xml contains SNAPSHOT version`
-    `if (!sh(returnStdout: true, script: "grep '<version>' pom.xml | grep 'SNAPSHOT'")?.trim()){`
-      `error ('-[ Missing SNAPSHOT version in POM! ]-------------------------------------------')`
-    `}`
-
-    `//# Compute release versions`
-    `def SNAPSHOT_VERSION=sh(returnStdout: true, script: "${MVN_HOME}/bin/mvn -B ${HELP_PLUGIN}:evaluate -Dexpression=project.version 2> /dev/null | grep -E '^[0-9]+(.[0-9]+)+-SNAPSHOT\$'").trim()`
-
-    `if (!SNAPSHOT_VERSION?.trim()) {`
-        `error('-[ Missing required snapshot version number! ]----------------------------------')`
-    `} else {`
-        `def versionTokens = SNAPSHOT_VERSION.split('-')`
-        `RELEASE_VERSION = versionTokens[0]`
-    `}`
-  
-  `def (MAJOR_VERSION, MINOR_VERSION) = RELEASE_VERSION.tokenize('.')  `
-  `def NEXT_MINOR_VERSION=(MINOR_VERSION as Integer) + 1`
-  `NEXT_VERSION=MAJOR_VERSION+'.'+NEXT_MINOR_VERSION+'-SNAPSHOT'`
-  `RELEASE_TAG=RELEASE_VERSION+'-RELEASE'`
-  
-  `echo "Current version: ${SNAPSHOT_VERSION}"`
-  `echo "Release version: ${RELEASE_VERSION}"`
-  `echo "Next version:    ${NEXT_VERSION}"`
-  `echo "Release tag:     ${RELEASE_TAG}"`
-  
-  `if (!SNAPSHOT_VERSION?.trim() || !RELEASE_VERSION?.trim() || !NEXT_VERSION?.trim()) {`
-    `error '-[ Missing required version numbers! ]------------------------------------------'`
-  `}`
-  
-  `if (DRY_RUN == 'true') {`
-    `echo '-[ Dry run turned on ]----------------------------------------------------------'  `
-    `TARGET = 'install'  `
-  `}`
-### Prepare branch
-`echo '-[ Prepare branch ]-------------------------------------------------------------'`
-       `def GIT_ORIGIN=sh(returnStdout: true, script: "git remote").trim()`
-       `def BRANCH_CHECK = sh(returnStdout: true, script: "git branch -r").trim().contains(GIT_ORIGIN+'/'+RELEASE_VERSION)`
-       
-     `if (BRANCH_CHECK) {`
-        `if ( OVERWRITE == 'true' ) {`
-          `echo "${GIT_ORIGIN}/${RELEASE_VERSION} branch already exists, deleting"`
-          `sh 'git push --delete ${GIT_ORIGIN} ${RELEASE_VERSION} && true'`
-        `} else {`
-          `error "${GIT_ORIGIN}/${RELEASE_VERSION} branch already exists"`
-        `}`
-      `}`
-     `echo '-[ Swiching to release branch ]-------------------------------------------------'`
-     `sh """`
-     `git checkout ${RELEASE_BRANCH} && true`
-     `git reset --hard ${GIT_ORIGIN}/${RELEASE_BRANCH} && true`
-     `# Always delete local branch if exists`
-     `git branch --delete ${RELEASE_VERSION} && true`
-     `git checkout -b ${RELEASE_VERSION}`
-     `"""`
-      `echo '-[ Release tag cleanup ]--------------------------------------------------------'`
-      `def TAG_CHECK = sh(returnStdout: true, script: "git tag").trim().contains(RELEASE_TAG)`
-      `if (TAG_CHECK) {`
-        `if (OVERWRITE == 'true' ) {`
-         `echo "${RELEASE_TAG} tag already exists, deleting"`
-         `sh "git push --delete origin ${RELEASE_TAG} && true"`
-        `} else {`
-         `error "${RELEASE_TAG} tag already exists"`
-        `}`
-        `//# Always delete local tag if exists`
-        `sh """`
-            `git tag --delete ${RELEASE_TAG} && true`
-            `"""`
-      `}`
-### Build Jersey
-`echo env.JAVA_HOME`
-     `echo '-[ Run maven release ]---------------------------------------------------------'`
-     `echo '-[ Set Release version ]-------------------------------------------------------'`
-     `sh """`
-        `${MVN_HOME}/bin/mvn -q versions:set -DremoveSnapshot`
-        `${MVN_HOME}/bin/mvn -q versions:commit`
-     `"""`
-     `echo '-[ Run release build ]---------------------------------------------------------'`
-     `sh "${MVN_HOME}/bin/mvn -q -U -C ${TARGET} -DskipTests"`
-### Prepare release
-`echo '-[ Configure git user ]--------------------------------------------------------'`
-     `sh 'git config --local user.email "jerseyrobot@java.net"'`
-     `sh 'git config --local user.name "jerseyrobot"'`
-     `echo '-[ Perform release commit to git ]---------------------------------------------'`
-     `sh "git commit -a -m ${RELEASE_VERSION}"`
-     `sh "git tag -m ${RELEASE_TAG} -a ${RELEASE_TAG}"`
-     `echo '-[ Set next snapshot version ]-------------------------------------------------'`
-     `sh "${MVN_HOME}/bin/mvn -q versions:set -DnextSnapshot"`
-     `sh "${MVN_HOME}/bin/mvn -q versions:commit"`
-     `echo '-[ Perform commit to git ]-----------------------------------------------------'`
-     `sh "git commit -a -m ${NEXT_VERSION}"`
-### Publish release
-`if (DRY_RUN == 'true') {`
-       `echo '-[ Prepared branch ]----------------------------------------------------------'`
-       `sh "git branch --list ${RELEASE_VERSION}"`
-       `echo '-[ Prepared tag ]-------------------------------------------------------------'`
-       `sh "git tag --list ${RELEASE_TAG}"`
-       `echo '-[ Prepared commits ]---------------------------------------------------------'`
-       `sh 'git log -n 5'`
-       `sh "git push https://${LOGIN}:${PASSWORD}@${REPO} ${RELEASE_VERSION} --dry-run"`
-       `return`
-     `}`
-     `sh "git push https://${LOGIN}:${PASSWORD}@${REPO} ${RELEASE_VERSION} --follow-tags"`
-
-## Links
-to view both links it is required to have Eclipse.org account and be logged into that account.
-
-[Pipeline release job (groovy syntax)](https://jenkins.eclipse.org/jersey/job/Jersey_release_pipeline/)
-[Sequential release job (SH syntax)](https://jenkins.eclipse.org/jersey/job/Jersey_release/)
