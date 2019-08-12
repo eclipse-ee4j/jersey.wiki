@@ -1,11 +1,13 @@
-* Jersey 2.28 - The initial release, contains updated dependencies and new licenses, January 2019.
-* Jersey 2.29 - Release of fixes provided by the community as well as new features, May-June 2019. The planned features include:
+* Jersey **2.28** - The initial release, contains updated dependencies and new licenses, **January 2019**.
+* Jersey **2.29** - Release of fixes provided by the community as well as new features, **June 2019**. The features include:
   * Possibility to pass Configuration properties from the environment variables or a config file
   * Microprofile Rest Client support
   * Update to Jetty connectors - based on feedback in the issue tracker, connectors should allow for richer configuration
   * JDK 11 support
   * Possibility to use HK2 AbstractBinder again
-* Jersey 2.30 - Possible updates to Jersey 2.29. JAX-RS 2.1.6 compliant. The planned features include:
+  * Spring 5 module
+* Jersey 2.29.1 - JAX-RS 2.1.6 compliant. First Jakarta EE 8 compliant release.
+* Jersey 2.30 - Possible updates to Jersey 2.29.1. The planned features include:
   * Configurable Jersey behavior using ExternalConfigurationProvider introduced in 2.29
   * Update to Netty and Apache Connectors
   * Automatic Modules names
