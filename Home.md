@@ -1,10 +1,17 @@
-[Eclipse Jersey Project](http://www.eclipse.org/ee4j/jersey)
+Welcome at [Eclipse Jersey Project](http://www.eclipse.org/ee4j/jersey). Jersey is JAX-RS 2.0 (JSR 339) and JAX-RS 2.1 (JSR 370) implementation. It is a Jakarta RESTful Web Services 2.1 compatible implementation. 
 ***
 
+### Information for Jersey Users
+* [Documentation](https://jersey.github.io/) page (ongoing content improvement & fixes)
+* [Jakarta REST API on GitHub](https://github.com/eclipse-ee4j/jaxrs-api/wiki)
+* [Roadmap](https://github.com/eclipse-ee4j/jersey/wiki/Road-Map) - Brief plans for upcoming year
+
+***
+### Information for Jersey Contributors
 * [About CQs](https://github.com/eclipse-ee4j/jersey/wiki/About-CQs)
-* [CI/CD](https://github.com/eclipse-ee4j/jersey/wiki/CI-CD) information
-* [Documentation](https://jersey.github.io/) page (yet to be transitioned)
-* [JAX-RS wiki](https://github.com/eclipse-ee4j/jaxrs-api/wiki)
 * [Missing Sign-off, Missing ECA](https://github.com/eclipse-ee4j/jersey/wiki/Missing-ECA,-Missing-Sign-off), what does it 
 mean
-* [Roadmap](https://github.com/eclipse-ee4j/jersey/wiki/Road-Map) - Brief plans for upcoming year
+
+***
+### Information for Jersey Committers
+* [CI/CD](https://github.com/eclipse-ee4j/jersey/wiki/CI-CD) information
