@@ -13,13 +13,16 @@
 
 ***
 ### Planned: 
-* Jersey 2.29.2 - The next release to appear soon. Possible updates to Jersey 2.29.1. The planned features include:
+* Jersey 2.30 - The next release to appear in December. The planned features include:
+  * HeaderDelegateProvider functional (again)
+  * HK2 skips @Inject fields (with CDI extension module) unless declared by HK2CustomBoundsTypeProvider
+  * Fix the HK2 AbstractBinder not to be invoked twice
+  * Update to Jetty, Netty and Apache Connectors
+  * add PreInvocationInterceptor and PostInvocationInterceptor SPI
+* Jersey 2.31 - The release using the old javax.ws.rs API
+  * Automatic module names
   * Configurable Jersey behavior using ExternalConfigurationProvider introduced in 2.29
-  * Update to Netty and Apache Connectors
-  * Automatic Modules names
-* Jersey 2.30 - The release using the old javax.ws.rs API
-  * Automatic module names to be added
-* Jersey 3.0 JAX-RS 2.2 compliant release. Jakarta REST bootstrap API included. jakarta.ws.rs API supported
+* Jersey 3.0 Jakarta Restful Web Services 2.2 compliant release. Jakarta REST bootstrap API included. jakarta.ws.rs API supported
   * Module info corresponding to the automatic module names
 * Jersey 3.0.1 - Release compatible with Jakarta REST 2.2 but not with Jakarta REST 2.3, yet.
 * Jersey 3.0.2 - [Jakarta REST 2.3](https://github.com/eclipse-ee4j/jaxrs-api/wiki/JAX-RS-2.3-Discussion) compliant release.
