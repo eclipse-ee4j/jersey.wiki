@@ -1,5 +1,9 @@
 Welcome at [Eclipse Jersey Project](http://www.eclipse.org/ee4j/jersey). Jersey is JAX-RS 2.0 (JSR 339) and JAX-RS 2.1 (JSR 370) implementation. It is a Jakarta RESTful Web Services 2.1 compatible implementation. 
+
+Branch 3.x contains changes for Jersey to become Jakarta RESTful Web Services 3.0 compatible implementation.
 ***
+
+
 
 ### Information for Jersey Users
 * [Documentation](https://jersey.github.io/) page (ongoing content improvement & fixes)
