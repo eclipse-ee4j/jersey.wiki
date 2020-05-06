@@ -1,15 +1,9 @@
-### Released:
-* Jersey **2.28** - The initial release, contains updated dependencies and new licenses, **January 2019**.
-* Jersey **2.29** - Release of fixes provided by the community as well as new features, **June 2019**. The features include:
-  * Possibility to pass Configuration properties from the environment variables or a config file
-  * Microprofile Rest Client 1.2 support 
-  * Update to Jetty connectors - based on feedback in the issue tracker, connectors should allow for richer configuration
-  * JDK 11 support
-  * Possibility to use HK2 AbstractBinder again
-  * Spring 5 module
-* Jersey **2.29.1** - Jakarta RESTful Web Services 2.1.6 compliant, **September 2019** The changes include:
-  * Microprofile Rest Client 1.3.1 support
-  * Update to Apache connectors - allows for richer configuration
+### Released 2.x:
+* Jersey **2.30.1** - **February 2020**. The main changes include:
+  * Fix Jersey with JDK 11 (JDK 8, JDK12, and JDK13) worked fine with 2.30
+  * Fix HK2 AbstractBinder injection in Features
+  * Netty Connector allows for reusing Netty Channels
+  * When multiple Cookies with the same name are used, the one that is not expired is used.
 * Jersey **2.30** - **January 2020**. The improvements include:
   * HeaderDelegateProvider functional (again)
   * HK2 skips @Inject fields (with CDI extension module) unless declared by HK2CustomBoundsTypeProvider
@@ -18,18 +12,33 @@
   * added PreInvocationInterceptor and PostInvocationInterceptor SPI
   * added InvocationBuilderListener SPI
   * Jersey works with JDK 13
-* Jersey **2.30.1** - **February 2020**. The main changes include:
-  * Fix Jersey with JDK 11 (JDK 8, JDK12, and JDK13) worked fine with 2.30
-  * Fix HK2 AbstractBinder injection in Features
-  * Netty Connector allows for reusing Netty Channels
-  * When multiple Cookies with the same name are used, the one that is not expired is used.
+* Jersey **2.29.1** - Jakarta RESTful Web Services 2.1.6 compliant, **September 2019** The changes include:
+  * Microprofile Rest Client 1.3.1 support
+  * Update to Apache connectors - allows for richer configuration
+* Jersey **2.29** - Release of fixes provided by the community as well as new features, **June 2019**. The features include:
+  * Possibility to pass Configuration properties from the environment variables or a config file
+  * Microprofile Rest Client 1.2 support 
+  * Update to Jetty connectors - based on feedback in the issue tracker, connectors should allow for richer configuration
+  * JDK 11 support
+  * Possibility to use HK2 AbstractBinder again
+  * Spring 5 module
+* Jersey **2.28** - The initial release, contains updated dependencies and new licenses, **January 2019**.
+***
+### Released 3.x:
+* Jersey 3.0.0-M1 - The first milestone release, uses the new _jakarta_ package based JAX-RS 3.0.0-M1 API, **April 2020**.
+  * Also depends on _jakarta_ annotation 2.0.0-RC1, and _jakarta_ JAX-B 3.0.0-RC2 APIs. All other APIs are still _javax_ package based.
+  * JSON support does not work, Jackson, Yasson, and Moxy still depend on the old _javax_ based JAX-RS API
+  * Microprofile REST Client support does not work, it depends on _javax_ based JAX-RS API. 
+  * Dropped Jackson1 support
 ***
 ### Planned: 
-* Jersey 3.0.0-M1 - The first milestone release, uses the new jakarta package based JAX-RS 3.0.0-M1 API. All other APIs are still javax.based.
-  * JSON support does not work, Jackson, Yasson, and Moxy still depend on the old javax based JAX-RS API
-  * Microprofile REST Client support does not work, it depends on javax based JAX-RS API. 
-  * Dropped Jackson1 support
-* Jersey 2.31 - The release using the old javax.ws.rs API
+* Jersey 3.0.0-M2 - The release using the new jakarta.ws.rs API, **mid-May 2020**
+  * Continue API package names jakartification, use new Weld, HK2
+* Jersey 2.31  - The release using the old javax.ws.rs API, **mid-May 2020**
+  * JDK 14, JDK 15 support
+  * Connector for [Helidon Web Client](https://medium.com/helidon/helidon-web-client-72e22f5d509a)
+  * Updated dependencies
+* Jersey 2.32 - The release using the old javax.ws.rs API
   * Automatic module names
 * Jersey 3.0.0 Jakarta Restful Web Services 3.0.0 compliant release. 
   * jakarta.ws.rs API supported
