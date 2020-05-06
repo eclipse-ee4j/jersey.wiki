@@ -8,7 +8,7 @@ Welcome at [Eclipse Jersey Project](http://www.eclipse.org/ee4j/jersey). Jersey 
 
 ***
 ### Information for Jersey Contributors
-* [About CQs](https://github.com/eclipse-ee4j/jersey/wiki/About-CQs)
+* [About CQs](https://github.com/eclipse-ee4j/jersey/wiki/About-CQs) - **CQ required** label
 * [Missing Sign-off, Missing ECA](https://github.com/eclipse-ee4j/jersey/wiki/Missing-ECA,-Missing-Sign-off), what does it 
 mean
 
