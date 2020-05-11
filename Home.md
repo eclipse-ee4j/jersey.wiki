@@ -13,7 +13,7 @@ Branch 3.x contains changes for Jersey to become Jakarta RESTful Web Services 3.
 ***
 ### Information for Jersey Contributors
 * [About CQs](https://github.com/eclipse-ee4j/jersey/wiki/About-CQs) - **CQ required** label
-* [Missing Sign-off, Missing ECA](https://github.com/eclipse-ee4j/jersey/wiki/Missing-ECA,-Missing-Sign-off), what does it 
+* [Missing Sign-off, Missing ECA](https://github.com/eclipse-ee4j/jersey/wiki/Missing-ECA,-Missing-Sign-off-by), what does it 
 mean
 
 ***
