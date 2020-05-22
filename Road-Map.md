@@ -1,4 +1,13 @@
 ### Released 2.x:
+* Jersey 2.31  - The release using the old javax.ws.rs API, **May 2020**
+  * JDK 14, JDK 15 support.
+  * Connector for [Helidon Web Client](https://medium.com/helidon/helidon-web-client-72e22f5d509a).
+  * Tighten Security on JAXB SaxParserFactory.
+  * Automatically Disable WADL when JAXB not on the classpath.
+  * READ_TIMEOUT settable per request for Jetty & Netty connectors.
+  * Apache connectors able to use System properties
+  * Improved [documentation](https://eclipse-ee4j.github.io/jersey.github.io/documentation/latest/index.html)
+  * Updated dependencies.
 * Jersey **2.30.1** - **February 2020**. The main changes include:
   * Fix Jersey with JDK 11 (JDK 8, JDK12, and JDK13) worked fine with 2.30
   * Fix HK2 AbstractBinder injection in Features
@@ -34,10 +43,8 @@
 ### Planned: 
 * Jersey 3.0.0-M2 - The release using the new jakarta.ws.rs API, **mid-May 2020**
   * Continue API package names jakartification, use new Weld, HK2
-* Jersey 2.31  - The release using the old javax.ws.rs API, **mid-May 2020**
-  * JDK 14, JDK 15 support
-  * Connector for [Helidon Web Client](https://medium.com/helidon/helidon-web-client-72e22f5d509a)
-  * Updated dependencies
+* Jersey 3.0.0-M3 - The release using the new jakarta.ws.rs API, **June 2020**
+  * Use new Moxy, JSON-P, JSON-B, Servlet & EJB API
 * Jersey 2.32 - The release using the old javax.ws.rs API
   * Automatic module names
 * Jersey 3.0.0 Jakarta Restful Web Services 3.0.0 compliant release. 
