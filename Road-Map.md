@@ -34,6 +34,8 @@
 * Jersey **2.28** - The initial release, contains updated dependencies and new licenses, **January 2019**.
 ***
 ### Released 3.x:
+* Jersey 3.0.0-M6 - Another public milestone release, uses APIs based on the _jakarta_ package that are part of the Jakarta EE 9 effort:
+  * Bean Validation, CDI, HK2, JAX-B, JSON-B, JSON-P, JPA, JTA, JSP, Servlet,...
 * Jersey 3.0.0-M1 - The first milestone release, uses the new _jakarta_ package based JAX-RS 3.0.0-M1 API, **April 2020**.
   * Also depends on _jakarta_ annotation 2.0.0-RC1, and _jakarta_ JAX-B 3.0.0-RC2 APIs. All other APIs are still _javax_ package based.
   * JSON support does not work, Jackson, Yasson, and Moxy still depend on the old _javax_ based JAX-RS API
@@ -41,14 +43,12 @@
   * Dropped Jackson1 support
 ***
 ### Planned: 
-* Jersey 3.0.0-M2 - The release using the new jakarta.ws.rs API, **mid-May 2020**
-  * Continue API package names jakartification, use new Weld, HK2
-* Jersey 3.0.0-M3 - The release using the new jakarta.ws.rs API, **June 2020**
-  * Use new Moxy, JSON-P, JSON-B, Servlet & EJB API
 * Jersey 2.32 - The release using the old javax.ws.rs API
   * Automatic module names
+* Jersey 3.0.0-RC1 Jakarta Restful Web Services 3.0.0 compliant release. A mostly stable release, with passing tests, with functionality mostly equal to Jersey 2.x, except for modules using 3rd party code depending on old _javax_ based API, such as Jackson, Spring, or Microprofile REST Client. 
 * Jersey 3.0.0 Jakarta Restful Web Services 3.0.0 compliant release. 
   * jakarta.ws.rs API supported
+  * Jakarta EE 9 compatible implementation
 * Jersey 3.0.1 - Release compatible with Jakarta REST 3.0.0 but not with Jakarta REST 3.1, yet. 
   
 * Jersey 3.1.0 - [Jakarta REST 3.1](https://github.com/eclipse-ee4j/jaxrs-api/wiki/JAX-RS-3.1-Discussion) compliant release.
