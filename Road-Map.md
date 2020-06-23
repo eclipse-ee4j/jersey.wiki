@@ -34,7 +34,7 @@
 * Jersey **2.28** - The initial release, contains updated dependencies and new licenses, **January 2019**.
 ***
 ### Released 3.x:
-* Jersey 3.0.0-M6 - Another public milestone release, uses APIs based on the _jakarta_ package that are part of the Jakarta EE 9 effort:
+* Jersey 3.0.0-M6 - Another public milestone release, **June 2020**. Uses APIs based on the _jakarta_ package that are part of the Jakarta EE 9 effort:
   * Bean Validation, CDI, HK2, JAX-B, JSON-B, JSON-P, JPA, JTA, JSP, Servlet,...
 * Jersey 3.0.0-M1 - The first milestone release, uses the new _jakarta_ package based JAX-RS 3.0.0-M1 API, **April 2020**.
   * Also depends on _jakarta_ annotation 2.0.0-RC1, and _jakarta_ JAX-B 3.0.0-RC2 APIs. All other APIs are still _javax_ package based.
