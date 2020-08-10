@@ -9,7 +9,7 @@
   * Improved [documentation](https://eclipse-ee4j.github.io/jersey.github.io/documentation/latest/index.html)
   * Updated dependencies.
 * Jersey **2.30.1** - **February 2020**. The main changes include:
-  * Fix Jersey with JDK 11 (JDK 8, JDK12, and JDK13) worked fine with 2.30
+  * Fix Jersey with JDK 11 (JDK 8, JDK12, and JDK13) worked fine with 2.29
   * Fix HK2 AbstractBinder injection in Features
   * Netty Connector allows for reusing Netty Channels
   * When multiple Cookies with the same name are used, the one that is not expired is used.
