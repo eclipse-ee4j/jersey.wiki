@@ -45,7 +45,15 @@
 ***
 ### Planned: 
 * Jersey 2.32 - The release using the old javax.ws.rs API
+  * new ClientBuilderListener SPI that allows for setting properties as a first thing before the Client is created.
+  * MP RestClient allows regexps on @Path of REST interfaces
+  * It is possible to define priority on Features, to guarantee the order of Feature processing
+  * Kryo uses setRegistrationRequired(true) by default 
+  * Updated support for Helidon 2.0.2 Connector
+* Jersey 2.33
   * Automatic module names
+  * Graal VM support
+  * Optionally, drop injection for small services
 * Jersey 3.0.0-RC1 Jakarta Restful Web Services 3.0.0 compliant release. A mostly stable release, with passing tests, with functionality mostly equal to Jersey 2.x, except for modules using 3rd party code depending on old _javax_ based API, such as Jackson, Spring, or Microprofile REST Client. 
 * Jersey 3.0.0 Jakarta Restful Web Services 3.0.0 compliant release. 
   * jakarta.ws.rs API supported
