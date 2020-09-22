@@ -47,6 +47,7 @@
 * Jersey 2.32 - The release using the old javax.ws.rs API
   * new ClientBuilderListener SPI that allows for setting properties as a first thing before the Client is created.
   * MP RestClient allows regexps on @Path of REST interfaces
+  * Update MP Rest Client support to 1.4.1
   * It is possible to define priority on Features, to guarantee the order of Feature processing
   * Kryo uses setRegistrationRequired(true) by default 
   * Updated support for Helidon 2.0.2 Connector
