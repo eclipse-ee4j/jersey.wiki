@@ -1,4 +1,14 @@
 ### Released 2.x:
+* Jersey 2.32 - The release using the old javax.ws.rs API
+  * new ClientBuilderListener SPI that allows for setting properties as a first thing before the Client is created.
+  * MP RestClient allows regexps on @Path of REST interfaces
+  * Update MP Rest Client support to 1.4.1
+  * It is possible to define priority on Features, to guarantee the order of Feature processing
+  * Kryo uses setRegistrationRequired(true) by default 
+  * Updated support for Helidon 2.0.2 Connector
+  * Allows using Apache HttpEntity as an Entity type for the request
+  * Feature that allows for Http 100 usage using the new Expect100ContinueFeature using the default HttpUrlConnector
+  * Better settings of READ_TIMEOUT and connection pool constraint for NettyConnector
 * Jersey 2.31  - The release using the old javax.ws.rs API, **May 2020**
   * JDK 14, JDK 15 support.
   * Connector for [Helidon Web Client](https://medium.com/helidon/helidon-web-client-72e22f5d509a).
@@ -44,13 +54,6 @@
   * Dropped Jackson1 support
 ***
 ### Planned: 
-* Jersey 2.32 - The release using the old javax.ws.rs API
-  * new ClientBuilderListener SPI that allows for setting properties as a first thing before the Client is created.
-  * MP RestClient allows regexps on @Path of REST interfaces
-  * Update MP Rest Client support to 1.4.1
-  * It is possible to define priority on Features, to guarantee the order of Feature processing
-  * Kryo uses setRegistrationRequired(true) by default 
-  * Updated support for Helidon 2.0.2 Connector
 * Jersey 2.33
   * Automatic module names
   * Graal VM support
