@@ -1,5 +1,5 @@
 ### Released 2.x:
-* Jersey 2.32 - The release using the old javax.ws.rs API
+* Jersey 2.32 - The release using the old javax.ws.rs API, **September 2020**
   * new ClientBuilderListener SPI that allows for setting properties as a first thing before the Client is created.
   * MP RestClient allows regexps on @Path of REST interfaces
   * Update MP Rest Client support to 1.4.1
