@@ -78,7 +78,7 @@
   * Automatic module names
   * Graal VM support
   * Jersey monitoring improvement
-Jersey 2.35
+* Jersey 2.35
   * Drop injection for small services
 * Jersey 3.0.0-RC1 Jakarta Restful Web Services 3.0.0 compliant release. A mostly stable release, with passing tests, with functionality mostly equal to Jersey 2.x, except for modules using 3rd party code depending on old _javax_ based API, such as Jackson, Spring, or Microprofile REST Client. 
 
