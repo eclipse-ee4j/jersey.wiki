@@ -2,7 +2,7 @@
 * Jersey 2.33 - The release using the old javax.ws.rs API, **December 2020**
   * Adopted ASM 9.0.
   * Adopted Jackson 2.11.
-  * Made JAX-B API optional, the dependencies are in the provided scope now.
+  * Made JAX-B API dependency optional.
   * Minor fixes and improvements.
 * Jersey 2.32 - The release using the old javax.ws.rs API, **September 2020**
   * new ClientBuilderListener SPI that allows for setting properties as a first thing before the Client is created.
