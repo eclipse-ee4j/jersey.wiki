@@ -49,7 +49,7 @@
 * Jersey **2.28** - The initial release, contains updated dependencies and new licenses, **January 2019**.
 ***
 ### Released 3.x:
-* Jersey 3.0.1, ** January 2021 **
+* Jersey 3.0.1, **January 2021**
   * Updates from Jersey 2.33
   * Fixed Jetty container on JDK 11
   * The Jakarta EE dependencies are final (CDI, BV, GF)
