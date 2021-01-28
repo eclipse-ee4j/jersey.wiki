@@ -51,7 +51,8 @@
 ### Released 3.x:
 * Jersey 3.0.1, ** January 2021 **
   * Updates from Jersey 2.33
-  * Fixed Jetty on JDK 11
+  * Fixed Jetty container on JDK 11
+  * The Jakarta EE dependencies are final (CDI, BV, GF)
   * Documentation available at https://eclipse-ee4j.github.io/jersey.github.io/documentation/latest3x/index.html
 * Jersey 3.0.0 Jakarta Restful Web Services 3.0.0 compliant release, **November 2020**.
   * jakarta.* package APIs supported
@@ -81,13 +82,12 @@
 * Jersey 2.34
   * Automatic module names
   * CDI injection works on a client
+  * @Inject can be used with @Context
   * Microprofile REST Client 2.0
   * Graal VM support
   * Jersey monitoring improvement
 * Jersey 2.35
   * Drop injection for small services
-* Jersey 3.0.0-RC1 Jakarta Restful Web Services 3.0.0 compliant release. A mostly stable release, with passing tests, with functionality mostly equal to Jersey 2.x, except for modules using 3rd party code depending on old _javax_ based API, such as Jackson, Spring, or Microprofile REST Client. 
-
 * Jersey 3.1.0 - [Jakarta REST 3.1](https://github.com/eclipse-ee4j/jaxrs-api/wiki/Jakarta-REST--3.1-Discussion) compliant release, around March 2021.
   * Jakarta REST bootstrap API included.
   * A mandatory default ExceptionMapper provided
