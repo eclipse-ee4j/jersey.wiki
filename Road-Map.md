@@ -79,16 +79,18 @@
   * Dropped Jackson1 support
 ***
 ### Planned: 
-* Jersey 2.34
-  * Automatic module names
+* Jersey 2.34 March 2021
   * CDI injection works on a client
-  * @Inject can be used with @Context
+  * @Inject can be used instead of @Context for JAX-RS interfaces
   * Microprofile REST Client 2.0
   * Graal VM support
   * Jersey monitoring improvement
 * Jersey 2.35
+  * Automatic module names
   * Drop injection for small services
-* Jersey 3.1.0 - [Jakarta REST 3.1](https://github.com/eclipse-ee4j/jaxrs-api/wiki/Jakarta-REST--3.1-Discussion) compliant release, around March 2021.
+* Jersey 3.0.2 - March 2021
+  * A release in alignment with Jersey 2.34 
+* Jersey 3.1.0 - [Jakarta REST 3.1](https://github.com/eclipse-ee4j/jaxrs-api/wiki/Jakarta-REST--3.1-Discussion) compliant release, around April 2021.
   * Jakarta REST bootstrap API included.
   * A mandatory default ExceptionMapper provided
   * Backward incompatible change: MessageBodyWriter will not get CompletionStage as the generic type argument, equivalent to ServerProperties.UNWRAP_COMPLETION_STAGE_IN_WRITER_ENABLE = true
