@@ -1,4 +1,12 @@
 ### Released 2.x:
+* Jersey 2.34 March 2021
+  * CDI injection works on a client
+  * @Inject can be used instead of @Context for JAX-RS interfaces in conjunction with jersey-cdi-rs-inject module
+  * Microprofile REST Client 2.0
+  * Smaller Jersey monitoring fixes
+  * Adopted ASM 9.1, partial JDK 17 support
+  * Multipart supports RFC 5987 filename attributes
+  * ParamConverter support for Arrays, Optional 
 * Jersey 2.33 - The release using the old javax.ws.rs API, **December 2020**
   * Adopted ASM 9.0.
   * Adopted Jackson 2.11.
@@ -79,16 +87,13 @@
   * Dropped Jackson1 support
 ***
 ### Planned: 
-* Jersey 2.34 March 2021
-  * CDI injection works on a client
-  * @Inject can be used instead of @Context for JAX-RS interfaces
-  * Microprofile REST Client 2.0
-  * Graal VM support
-  * Jersey monitoring improvement
-* Jersey 2.35
+* Jersey 2.35 (May 2021)
   * Automatic module names
   * Drop injection for small services
-* Jersey 3.0.2 - March 2021
+  * Graal VM support
+  * Jersey monitoring improvement
+  * JDK 16 support
+* Jersey 3.0.2 - MApril 02021
   * A release in alignment with Jersey 2.34 
 * Jersey 3.1.0 - [Jakarta REST 3.1](https://github.com/eclipse-ee4j/jaxrs-api/wiki/Jakarta-REST--3.1-Discussion) compliant release, around April 2021.
   * Jakarta REST bootstrap API included.
