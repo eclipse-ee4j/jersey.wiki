@@ -1,5 +1,5 @@
 ### Released 2.x:
-* Jersey 2.34 March 2021
+* Jersey 2.34 April 2021
   * CDI injection works on a client
   * @Inject can be used instead of @Context for JAX-RS interfaces in conjunction with jersey-cdi-rs-inject module
   * Microprofile REST Client 2.0
@@ -7,6 +7,7 @@
   * Adopted ASM 9.1, partial JDK 17 support
   * Multipart supports RFC 5987 filename attributes
   * ParamConverter support for Arrays, Optional 
+  * Fixes CVE-2021-28168
 * Jersey 2.33 - The release using the old javax.ws.rs API, **December 2020**
   * Adopted ASM 9.0.
   * Adopted Jackson 2.11.
