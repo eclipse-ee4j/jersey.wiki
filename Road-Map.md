@@ -58,6 +58,16 @@
 * Jersey **2.28** - The initial release, contains updated dependencies and new licenses, **January 2019**.
 ***
 ### Released 3.x:
+* Jersey 3.0.2 - April 2021
+  * A release in alignment with Jersey 2.34
+  * Better Jetty 11 support
+  * CDI injection works on a client
+  * @Inject can be used instead of @Context for JAX-RS interfaces in conjunction with jersey-cdi-rs-inject module
+  * Smaller Jersey monitoring fixes
+  * Adopted ASM 9.1, partial JDK 17 support
+  * Multipart supports RFC 5987 filename attributes
+  * ParamConverter support for Arrays, Optional 
+  * Fixes CVE-2021-28168
 * Jersey 3.0.1, **January 2021**
   * Updates from Jersey 2.33
   * Fixed Jetty container on JDK 11
@@ -88,21 +98,21 @@
   * Dropped Jackson1 support
 ***
 ### Planned: 
-* Jersey 2.35 (May 2021)
-  * Automatic module names
-  * Drop injection for small services
-  * Graal VM support
-  * Jersey monitoring improvement
+* Jersey 2.35 (June 2021)
+  * Graal VM / native image support
   * JDK 16 support
-* Jersey 3.0.2 - MApril 02021
-  * A release in alignment with Jersey 2.34 
-* Jersey 3.1.0 - [Jakarta REST 3.1](https://github.com/eclipse-ee4j/jaxrs-api/wiki/Jakarta-REST--3.1-Discussion) compliant release, around April 2021.
+  * JDK 17 support
+  * automatic module names / module-info
+* Jersey 3.0.3 (June 2021)
+  * Alignment with Jersey 2.35 
+* Jersey 3.1.0 - [Jakarta REST 3.1](https://github.com/eclipse-ee4j/jaxrs-api/wiki/Jakarta-REST--3.1-Discussion) compliant release, June-July 2021.
   * Jakarta REST bootstrap API included.
   * A mandatory default ExceptionMapper provided
   * Backward incompatible change: MessageBodyWriter will not get CompletionStage as the generic type argument, equivalent to ServerProperties.UNWRAP_COMPLETION_STAGE_IN_WRITER_ENABLE = true
 * Jersey 3.2.0 
-  * Module info corresponding to the automatic module names
-
+  * better CDI Alignment, move towards Jakarta EE 10.
+  
 ***
 
 * Jersey 4.0 - [Jakarta REST 4.0](https://github.com/eclipse-ee4j/jaxrs-api/wiki/Jakarta-REST-4.0-Discussion) compliant release 
+  * Incompatible with Jakarta REST 3.x
