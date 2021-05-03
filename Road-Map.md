@@ -1,3 +1,4 @@
+Both Jersey 2 (javax compatible) & Jersey 3 (jakarta compatible) branches are being developed at a time:
 ### Released 2.x:
 * Jersey 2.34 April 2021
   * CDI injection works on a client
