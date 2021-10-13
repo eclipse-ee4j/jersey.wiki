@@ -1,5 +1,12 @@
 Both Jersey 2 (javax compatible) & Jersey 3 (jakarta compatible) branches are being developed at a time:
 ### Released 2.x:
+* Jersey 2.35 September 2021
+  * JDK 17 support
+  * Native image support for core Jersey modules
+  * Jersey Test JUnit 5 support
+  * Optional<T> support in Path/Query/.../Param
+  * First Beta incubating module for supporting CDI InjectionManager without HK2 in EE environment
+  * Support for Feature & Dynamic feature as a JDK service (requirement for Jakarta REST 3.1)
 * Jersey 2.34 April 2021
   * CDI injection works on a client
   * @Inject can be used instead of @Context for JAX-RS interfaces in conjunction with jersey-cdi-rs-inject module
@@ -59,6 +66,9 @@ Both Jersey 2 (javax compatible) & Jersey 3 (jakarta compatible) branches are be
 * Jersey **2.28** - The initial release, contains updated dependencies and new licenses, **January 2019**.
 ***
 ### Released 3.x:
+* Jersey 3.0.3 - September 2021
+  * A release in alignment with Jersey 2.35
+  * 
 * Jersey 3.0.2 - April 2021
   * A release in alignment with Jersey 2.34
   * Better Jetty 11 support
@@ -99,19 +109,15 @@ Both Jersey 2 (javax compatible) & Jersey 3 (jakarta compatible) branches are be
   * Dropped Jackson1 support
 ***
 ### Planned: 
-* Jersey 2.35 (June 2021)
-  * Graal VM / native image support
-  * JDK 16 support
-  * JDK 17 support
-  * automatic module names / module-info
-* Jersey 3.0.3 (June 2021)
-  * Alignment with Jersey 2.35 
 * Jersey 3.1.0 - [Jakarta REST 3.1](https://github.com/eclipse-ee4j/jaxrs-api/wiki/Jakarta-REST--3.1-Discussion) compliant release, June-July 2021.
   * Jakarta REST bootstrap API included.
+  * EntityPart implementation
+  * Microprofile REST Client implementation is back
   * A mandatory default ExceptionMapper provided
+  * Full list [here](https://github.com/eclipse-ee4j/jersey/projects/2) 
   * Backward incompatible change: MessageBodyWriter will not get CompletionStage as the generic type argument, equivalent to ServerProperties.UNWRAP_COMPLETION_STAGE_IN_WRITER_ENABLE = true
-* Jersey 3.2.0 
-  * better CDI Alignment, move towards Jakarta EE 10.
+* Jersey 3.1.1 
+  * See the [list](https://github.com/eclipse-ee4j/jersey/projects/6) 
   
 ***
 
