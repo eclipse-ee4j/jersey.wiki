@@ -65,7 +65,27 @@ Both Jersey 2 (javax compatible) & Jersey 3 (jakarta compatible) branches are be
   * Spring 5 module
 * Jersey **2.28** - The initial release, contains updated dependencies and new licenses, **January 2019**.
 ***
+### Staged 3.1.0:
+* Jersey 3.1.0-M1:
+  * MP REST Client 3.0 support
+  * Jackson 2.13 support & Jackson JAX-B/3 Annotations
+  * Optionally disallow HTTP requests without a media type (*/*) to match any @Consumes
+  * @ApplicationPath support in the non-servlet deployments
+  * Add BeanParam support to WebResourceFactory of Jersey proxy-client
+  * Jakarta REST bootstrap API included.
+  * EntityPart implementation
+  * Microprofile REST Client implementation is back
+  * A mandatory default ExceptionMapper provided
+  * JSON-B impl replaced with Parsson dependency
+* Jersey 3.1.0-M2:
+   * Support Jakarta EE 10 dependencies (Servlet 6, CDI 4) 
 ### Released 3.x:
+* Jersey 3.0.4 - February 2022
+  * MP REST Client 3.0 support
+  * Jackson 2.13 support & Jackson JAX-B/3 Annotations
+  * Optionally disallow HTTP requests without a media type (*/*) to match any @Consumes
+  * @ApplicationPath support in the non-servlet deployments (SE environment)
+  * Add BeanParam support to WebResourceFactory of Jersey proxy-client
 * Jersey 3.0.3 - September 2021
   * A release in alignment with Jersey 2.35
   * 
@@ -108,8 +128,21 @@ Both Jersey 2 (javax compatible) & Jersey 3 (jakarta compatible) branches are be
   * Microprofile REST Client support does not work, it depends on _javax_ based JAX-RS API. 
   * Dropped Jackson1 support
 ***
-### Planned: 
-* Jersey 3.1.0 - [Jakarta REST 3.1](https://github.com/eclipse-ee4j/jaxrs-api/wiki/Jakarta-REST--3.1-Discussion) compliant release, June-July 2021.
+### Planned:
+* Jersey 2.36 - March 2022
+  * Apache HTTP 5 Client
+  * Fixes backported from 3.1.0
+  * JAX-RS 2.1 (Jakarta EE 8 / Java EE 8) compatible release
+* Jersey 3.0.5 - June 2022
+  * Jakarta RESTful Web Services 3.0 (Jakarta EE 9) compatible release
+* Jersey 3.1.0-M3 February 2022
+  * Support JPMS (module.info)
+  * new JDK 11 Client Connector
+  * new Apache HTTP Client 5 Connector
+  * Helidon 3.0.0-M1 Client Connector
+  * Spring 6 module
+  * SeBootstrap.Instance will not start on restricted ports (80, 443) by default
+* Jersey 3.1.0 - [Jakarta REST 3.1](https://github.com/eclipse-ee4j/jaxrs-api/wiki/Jakarta-REST--3.1-Discussion) compliant release, March 2022.
   * Jakarta REST bootstrap API included.
   * EntityPart implementation
   * Microprofile REST Client implementation is back
@@ -118,7 +151,7 @@ Both Jersey 2 (javax compatible) & Jersey 3 (jakarta compatible) branches are be
   * Backward incompatible change: MessageBodyWriter will not get CompletionStage as the generic type argument, equivalent to ServerProperties.UNWRAP_COMPLETION_STAGE_IN_WRITER_ENABLE = true
 * Jersey 3.1.1 
   * See the [list](https://github.com/eclipse-ee4j/jersey/projects/6) 
-  
+ 
 ***
 
 * Jersey 4.0 - [Jakarta REST 4.0](https://github.com/eclipse-ee4j/jaxrs-api/wiki/Jakarta-REST-4.0-Discussion) compliant release 
