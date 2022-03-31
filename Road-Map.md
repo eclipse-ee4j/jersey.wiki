@@ -79,6 +79,13 @@ Both Jersey 2 (javax compatible) & Jersey 3 (jakarta compatible) branches are be
   * JSON-B impl replaced with Parsson dependency
 * Jersey 3.1.0-M2:
    * Support Jakarta EE 10 dependencies (Servlet 6, CDI 4) 
+* Jersey 3.1.0-M3:
+   * Compliant version compatible with Jakarta REST 3.1
+   * Changes in default ports of SeBootstrap - 80 & 443 changed for 8080 & 8443
+* Jersey 3.1.0-M4:
+   * Updated CDI, BV, EL versions
+* Jersey 3.1.0-M5:
+   * Fix OSGi headers
 ### Released 3.x:
 * Jersey 3.0.4 - February 2022
   * MP REST Client 3.0 support
@@ -129,20 +136,20 @@ Both Jersey 2 (javax compatible) & Jersey 3 (jakarta compatible) branches are be
   * Dropped Jackson1 support
 ***
 ### Planned:
-* Jersey 2.36 - March 2022
+* Jersey 2.36 - April/May 2022
   * Apache HTTP 5 Client
   * Fixes backported from 3.1.0
   * JAX-RS 2.1 (Jakarta EE 8 / Java EE 8) compatible release
-* Jersey 3.0.5 - June 2022
+* Jersey 3.0.5 - April/May 2022
   * Jakarta RESTful Web Services 3.0 (Jakarta EE 9) compatible release
-* Jersey 3.1.0-M3 February 2022
+  * MP Config 3.0
+  * Helidon 3.0.0-M1 Client Connector
+* Jersey 3.1.0-M6 April 2022
   * Support JPMS (module.info)
   * new JDK 11 Client Connector
   * new Apache HTTP Client 5 Connector
-  * Helidon 3.0.0-M1 Client Connector
   * Spring 6 module
-  * SeBootstrap.Instance will not start on restricted ports (80, 443) by default
-* Jersey 3.1.0 - [Jakarta REST 3.1](https://github.com/eclipse-ee4j/jaxrs-api/wiki/Jakarta-REST--3.1-Discussion) compliant release, March 2022.
+* Jersey 3.1.0 - [Jakarta REST 3.1](https://github.com/eclipse-ee4j/jaxrs-api/wiki/Jakarta-REST--3.1-Discussion) compliant release, May 2022.
   * Jakarta REST bootstrap API included.
   * EntityPart implementation
   * Microprofile REST Client implementation is back
