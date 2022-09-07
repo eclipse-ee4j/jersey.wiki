@@ -113,6 +113,7 @@ Both Jersey 2 (javax compatible) & Jersey 3 (jakarta compatible) branches are be
   * A mandatory default ExceptionMapper provided
   * JSON-B impl replaced with Parsson dependency
 
+***
 ### Released 3.x (Jakarta EE9):
 * Jersey 3.0.8 - Sep 2022
   * OSGi support for cdi-rs-inject module.
@@ -123,20 +124,20 @@ Both Jersey 2 (javax compatible) & Jersey 3 (jakarta compatible) branches are be
   * Proxy support for the default HttpUrlConnector.  
   * Support CompletionStage<Response>
 * Jersey 3.0.5 - Jun 2022
- * The notable features inherited from 2.36:
-   * Apache HTTP Client 5.x support
-   * Ability to redact HTTP headers on LoggingFeature
-   * JacksonFeature configurable to enable and disable certain Jackson modules
-   * Jackson Adopt Jackson 2.13.3 support
-   * JDK 19 support
-   * Netty Connector follow-redirects support
-   * Netty Connector HTTP proxy support
-   * Netty Connector proxy handler to support JDK's options
- * The notable features in 3.0.5:
-   * Helidon Connector support is back
-   * MP Config support is updated to 3.0
-   * MP Rest Client support is back
-   * Spring 6 support
+  * The notable features inherited from 2.36:
+    * Apache HTTP Client 5.x support
+    * Ability to redact HTTP headers on LoggingFeature
+    * JacksonFeature configurable to enable and disable certain Jackson modules
+    * Jackson Adopt Jackson 2.13.3 support
+    * JDK 19 support
+    * Netty Connector follow-redirects support
+    * Netty Connector HTTP proxy support
+    * Netty Connector proxy handler to support JDK's options
+  * The notable features in 3.0.5:
+    * Helidon Connector support is back
+    * MP Config support is updated to 3.0
+    * MP Rest Client support is back
+    * Spring 6 support
 * Jersey 3.0.4 - February 2022
   * MP REST Client 3.0 support
   * Jackson 2.13 support & Jackson JAX-B/3 Annotations
