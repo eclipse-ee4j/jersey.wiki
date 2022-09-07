@@ -2,7 +2,7 @@ Both Jersey 2 (javax compatible) & Jersey 3 (jakarta compatible) branches are be
 ### Released 2.x (EE8 - javax compatible):
 * Jersey 2.37 Sep 2022
   * Support GSON JSON media (jersey-media-json-gson)
-  * Support CompletionStage<Response>
+  * Support CompletionStage&lt;Response&gt;
   * Additional Jetty client properties
   * OSGi support for Jetty & Netty client, cdi-rs-inject, jersey-media-kryo, and jersey-declaratove-linking modules.
   * Proxy support for the default HttpUrlConnector. 
@@ -122,7 +122,7 @@ Both Jersey 2 (javax compatible) & Jersey 3 (jakarta compatible) branches are be
 * Jersey 3.0.6 - Aug 2022
   * Support GSON JSON media (jersey-media-json-gson)
   * Proxy support for the default HttpUrlConnector.  
-  * Support CompletionStage<Response>
+  * Support CompletionStage&lt;Response&gt;
 * Jersey 3.0.5 - Jun 2022
   * The notable features inherited from 2.36:
     * Apache HTTP Client 5.x support
