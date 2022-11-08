@@ -81,6 +81,14 @@ Both Jersey 2 (javax compatible) & Jersey 3 (jakarta compatible) branches are be
 * Jersey **2.28** - The initial release, contains updated dependencies and new licenses, **January 2019**.
 ***
 ### Released 3.1.x (Jakarta EE10):
+* Jersey 3.1.0
+  * Jakarta EE 10 compatible final release
+  * Better @Inject support of Jakarta REST classes
+  * Fixed Container#reload not to log an exception regarding HK2 restart
+  * Updated dependencies to EE 10 APIs and related implementations
+  * Updated ASM to 9.4 for JDK 20 support
+* Jersey 3.1.0-M8:
+  * OSGi header updates
 * Jersey 3.1.0-M7:
   * Updated dependencies
   * Apache HTTP Client 5.x Connector
