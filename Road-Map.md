@@ -196,9 +196,6 @@ Both Jersey 2 (javax compatible) & Jersey 3 (jakarta compatible) branches are be
 ### Planned:
 * Jersey 2.38 - December 2022
   * Performance related
-* Jersey 3.0.9 - December 2022
-* Jersey 3.1.0 - [Jakarta REST 3.1](https://github.com/eclipse-ee4j/jaxrs-api/wiki/Jakarta-REST--3.1-Discussion) compliant release, September 2022.
-  * Backward incompatible change: MessageBodyWriter will not get CompletionStage as the generic type argument, equivalent to ServerProperties.UNWRAP_COMPLETION_STAGE_IN_WRITER_ENABLE = true
 * Jersey 3.2.0 - December 2022
   * JPMS for 3.1.x
 * Jersey 3.1.1 
