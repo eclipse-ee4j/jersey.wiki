@@ -1,5 +1,11 @@
 Both Jersey 2 (javax compatible) & Jersey 3 (jakarta compatible) branches are being developed at a time:
 ### Released 2.x (EE8 - javax compatible):
+* Jersey 2.38 Dec 2022
+  * Performance improvements
+  * Java 20 support
+  * Fix for Container#reload functionality
+  * Fewer occurrences of the same warning messages
+  * JUnit 5 is the main test engine for Jersey Test Framework
 * Jersey 2.37 Sep 2022
   * Support GSON JSON media (jersey-media-json-gson)
   * Support CompletionStage&lt;Response&gt;
@@ -123,6 +129,12 @@ Both Jersey 2 (javax compatible) & Jersey 3 (jakarta compatible) branches are be
 
 ***
 ### Released 3.x (Jakarta EE9):
+* Jersey 3.0.9 - Dec 2022
+  * Performance improvements
+  * Java 20 support
+  * Fix for Container#reload functionality
+  * Fewer occurrences of the same warning messages
+  * JUnit 5 is the main test engine for Jersey Test Framework
 * Jersey 3.0.8 - Sep 2022
   * OSGi support for cdi-rs-inject module.
 * Jersey 3.0.7 - Aug 2022
