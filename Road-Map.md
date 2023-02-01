@@ -87,6 +87,12 @@ Both Jersey 2 (javax compatible) & Jersey 3 (jakarta compatible) branches are be
 * Jersey **2.28** - The initial release, contains updated dependencies and new licenses, **January 2019**.
 ***
 ### Released 3.1.x (Jakarta EE10):
+* Jersey 3.1.1 - Jan 2023
+  * Performance improvements
+  * Java 20 support
+  * Fix for Container#reload functionality
+  * Fewer occurrences of the same warning messages
+  * JUnit 5 is the main test engine for Jersey Test Framework
 * Jersey 3.1.0
   * Jakarta EE 10 compatible final release
   * Better @Inject support of Jakarta REST classes
@@ -206,13 +212,13 @@ Both Jersey 2 (javax compatible) & Jersey 3 (jakarta compatible) branches are be
   * Dropped Jackson1 support
 ***
 ### Planned:
-* Jersey 2.38 - December 2022
-  * Performance related
-* Jersey 3.2.0 - December 2022
+* Jersey 2.39 - February 2022
+  * SNI support
+* Jersey 3.2.0 - March 2023
   * JPMS for 3.1.x
-* Jersey 3.1.1 
+* Jersey 3.1.2 - March 2023
   * See the [list](https://github.com/eclipse-ee4j/jersey/projects/6) 
 
 ***
-* Jersey 4.0 - [Jakarta REST 4.0](https://github.com/eclipse-ee4j/jaxrs-api/wiki/Jakarta-REST-4.0-Discussion) compliant release 
+* Jersey 4.0 - [Jakarta REST 4.0](https://github.com/eclipse-ee4j/jaxrs-api/wiki/Jakarta-REST-4.0-Discussion) compliant release, **2024**
   * Incompatible with Jakarta REST 3.x
