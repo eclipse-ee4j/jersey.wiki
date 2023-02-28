@@ -1,5 +1,9 @@
-Both Jersey 2 (javax compatible) & Jersey 3 (jakarta compatible) branches are being developed at a time:
+Both Jersey 2 (javax compatible) & Jersey 3 (Jakarta compatible) branches are being developed at a time:
 ### Released 2.x (EE8 - javax compatible):
+* Jersey 2.39 Feb 2023
+  * Better SNI support, the SNIServerName is set by the user-specified HOST HTTP header
+  * For the pure Jersey client, with no Injection points (No @Context and @Inject), HK2 is no longer required
+  * Jersey no longer fails with JDK unsupported by the ASM, it just prints a warning. Made to support JDK 21 without the ASM supporting it, yet.
 * Jersey 2.38 Dec 2022
   * Performance improvements
   * Java 20 support
