@@ -1,5 +1,10 @@
 Both Jersey 2 (javax compatible) & Jersey 3 (Jakarta compatible) branches are being developed at a time:
 ### Released 2.x (EE8 - javax compatible):
+* Jersey 2.39.1 Mar 2023
+  * Fixed a bug with MediaType caching
+  * Support for Jersey modules to be able to be instantiated by 3rd party Jakarta REST implementations while injecting with `@Context`
+  * Fixed archetypes to pass JUnit 5 tests
+  * Jetty connector accepts custom HostNameVerifier registered by ClientBuilder#hostnameVerifier()
 * Jersey 2.39 Feb 2023
   * Better SNI support, the SNIServerName is set by the user-specified HOST HTTP header
   * For the pure Jersey client, with no Injection points (No @Context and @Inject), HK2 is no longer required
