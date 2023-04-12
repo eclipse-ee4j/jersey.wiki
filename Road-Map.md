@@ -1,7 +1,7 @@
 The following branches are being developed at a time:
-* [Jersey 2.x](#released-2.x) (EE8 - javax compatible) 
-* [Jersey 3.0.x](#released-3.0.x) (Jakarta EE9 compatible)
-* [Jersey 3.1.x](#released-3.1.x) (Jakarta EE10 compatible)
+* [Jersey 2.x](#released-2.x:) (EE8 - javax compatible) 
+* [Jersey 3.0.x](#released-3.0.x:) (Jakarta EE9 compatible)
+* [Jersey 3.1.x](#released-3.1.x:) (Jakarta EE10 compatible)
 We also have some planned future releases:
 * [Planned](#planned)
 
