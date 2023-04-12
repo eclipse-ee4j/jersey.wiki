@@ -1,11 +1,11 @@
 The following branches are being developed at a time:
-* [Jersey 2.x](#released-2.x:) (EE8 - javax compatible) 
-* [Jersey 3.0.x](#released-3.0.x:) (Jakarta EE9 compatible)
-* [Jersey 3.1.x](#released-3.1.x:) (Jakarta EE10 compatible)
+* [Jersey 2.x](#released-2.x) (EE8 - javax compatible) 
+* [Jersey 3.0.x](#released-3.0.x) (Jakarta EE9 compatible)
+* [Jersey 3.1.x](#released-3.1.x) (Jakarta EE10 compatible)
 We also have some planned future releases:
 * [Planned](#planned)
 
-### Released 2.x:
+### Released 2.x
 * Jersey 2.39.1 Mar 2023
   * Fixed a bug with MediaType caching
   * Support for Jersey modules to be able to be instantiated by 3rd party Jakarta REST implementations while injecting with `@Context`
@@ -101,7 +101,7 @@ We also have some planned future releases:
   * Spring 5 module
 * Jersey **2.28** - The initial release, contains updated dependencies and new licenses, **January 2019**.
 ***
-### Released 3.1.x:
+### Released 3.1.x
 * Jersey 3.1.1 - Jan 2023
   * Performance improvements
   * Java 20 support
