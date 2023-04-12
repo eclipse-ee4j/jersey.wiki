@@ -144,6 +144,11 @@ Both Jersey 2 (javax compatible) & Jersey 3 (Jakarta compatible) branches are be
 
 ***
 ### Released 3.x (Jakarta EE9):
+* Jersey 3.0.10 - March 2023
+  * Fixed a bug with MediaType caching
+  * Support for Jersey modules to be able to be instantiated by 3rd party Jakarta REST implementations while injecting with `@Context`
+  * Fixed archetypes to pass JUnit 5 tests
+  * Jetty connector accepts custom HostNameVerifier registered by ClientBuilder#hostnameVerifier()
 * Jersey 3.0.9 - Dec 2022
   * Performance improvements
   * Java 20 support
@@ -221,14 +226,14 @@ Both Jersey 2 (javax compatible) & Jersey 3 (Jakarta compatible) branches are be
   * Dropped Jackson1 support
 ***
 ### Planned:
-* Jersey 2.40 - April 2022
-  * Better CDI/Weld support
-* Jersey 3.0.10 - March 2023
-  * Features from 2.39
+* Jersey 2.40 - May 2022
+  * Connector improvements
+* Jersey 3.0.11 - May 2023
+  * Features from 2.40
   * Jakarta EE 9 compatible next iteration
-* Jersey 3.2.0 - March 2023
+* Jersey 3.2.0 - May 2023
   * JPMS for 3.1.x
-* Jersey 3.1.2 - March 2023
+* Jersey 3.1.2 - April 2023
   * See the [list](https://github.com/eclipse-ee4j/jersey/projects/6) 
 * Jersey 3.3.0 - Sep 2023
   * Successor for 3.1 & 3.2
