@@ -1,4 +1,4 @@
-The following branches are being developed at a time:
+The following branches are currently being developed:
 * [Jersey 2.x](#released-2x) (EE8 - javax compatible) 
 * [Jersey 3.0.x](#released-30x) (Jakarta EE9 compatible)
 * [Jersey 3.1.x](#released-31x) (Jakarta EE10 compatible)
