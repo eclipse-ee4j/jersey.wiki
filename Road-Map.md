@@ -1,4 +1,4 @@
-Both Jersey 2 (javax compatible) & Jersey 3 (Jakarta compatible) branches are being developed at a time:
+[Jersey 2.x](#released-2.x) (javax compatible), [Jersey 3.0.x](#released-3.0.x) (Jakarta EE9 compatible), and [Jersey 3.1.x](#released-3.1.x) branches are being developed at a time:
 ### Released 2.x (EE8 - javax compatible):
 * Jersey 2.39.1 Mar 2023
   * Fixed a bug with MediaType caching
@@ -143,7 +143,7 @@ Both Jersey 2 (javax compatible) & Jersey 3 (Jakarta compatible) branches are be
   * JSON-B impl replaced with Parsson dependency
 
 ***
-### Released 3.x (Jakarta EE9):
+### Released 3.0.x (Jakarta EE9):
 * Jersey 3.0.10 - March 2023
   * Fixed a bug with MediaType caching
   * Support for Jersey modules to be able to be instantiated by 3rd party Jakarta REST implementations while injecting with `@Context`
