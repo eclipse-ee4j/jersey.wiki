@@ -103,6 +103,12 @@ We also have some planned future releases:
 * Jersey **2.28** - The initial release, contains updated dependencies and new licenses, **January 2019**.
 ***
 ### Released 3.1.x:
+* Jersey 3.1.2 - May 2023
+  * Better SNI support, the SNIServerName is set by the user-specified HOST HTTP header
+  * For the pure Jersey client, with no Injection points (No @Context and @Inject), HK2 is no longer required
+  * Jersey no longer fails with JDK unsupported by the ASM, it just prints a warning.
+  * JDK 21 support 
+  * Jetty connector accepts custom HostNameVerifier registered by ClientBuilder#hostnameVerifier()
 * Jersey 3.1.1 - Jan 2023
   * Performance improvements
   * Java 20 support
@@ -233,15 +239,13 @@ We also have some planned future releases:
   * Dropped Jackson1 support
 ***
 ### Planned:
-* Jersey 2.40 - May 2022
+* Jersey 2.40 - June 2022
   * Connector improvements
-* Jersey 3.0.11 - May 2023
+* Jersey 3.0.11 - June 2023
   * Features from 2.40
   * Jakarta EE 9 compatible next iteration
 * Jersey 3.2.0 - May 2023
   * JPMS for 3.1.x
-* Jersey 3.1.2 - April 2023
-  * See the [list](https://github.com/eclipse-ee4j/jersey/projects/6) 
 * Jersey 3.3.0 - Sep 2023
   * Successor for 3.1 & 3.2
 ***
