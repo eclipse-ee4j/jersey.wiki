@@ -7,6 +7,12 @@ We also have some planned future releases:
 * [Planned](#planned)
 
 ### Released 2.x:
+* Jersey 2.40 June 2023
+  * ASM 9.5 (JDK 21 support)
+  * Netty Connector supports RequestEntityProcessing.BUFFERED (i.e. not only chunk encoding)
+  * Allow for choosing the client connector using ClientProperties.CONNECTOR_PROVIDER property. Works also when the property is set using microprofile-config.properties (with org.glassfish.jersey.ext.microprofile:jersey-mp-config & org.eclipse.microprofile.config implementation)
+  * ParamConverters #toString() and fromString() do not throw IEA exception by default (unless configured to do so by CommonProprties.PARAM_CONVERTERS_THROW_IAE) to speedup request processing.
+  * A number of fixes
 * Jersey 2.39.1 Mar 2023
   * Fixed a bug with MediaType caching
   * Support for Jersey modules to be able to be instantiated by 3rd party Jakarta REST implementations while injecting with `@Context`
