@@ -245,8 +245,8 @@ We also have some planned future releases:
   * Dropped Jackson1 support
 ***
 ### Planned:
-* Jersey 2.40 - June 2022
-  * Connector improvements
+* Jersey 2.41 - September 2022
+  * RFC 6570 implementation for UriBuilder
 * Jersey 3.0.11 - June 2023
   * Features from 2.40
   * Jakarta EE 9 compatible next iteration
