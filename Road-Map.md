@@ -251,14 +251,16 @@ We also have some planned future releases:
   * Dropped Jackson1 support
 ***
 ### Planned:
-* Jersey 2.41 - September 2022
+* Jersey 2.41 - September 2023
   * RFC 6570 implementation for UriBuilder
-* Jersey 3.0.11 - June 2023
+* Jersey 3.1.3 - July 2023
+  * Features from 2.40 
+* Jersey 3.0.12 - September 2023
   * Features from 2.40
   * Jakarta EE 9 compatible next iteration
-* Jersey 3.2.0 - May 2023
+* Jersey 3.2.0 - Oct 2023
   * JPMS for 3.1.x
-* Jersey 3.3.0 - Sep 2023
+* Jersey 3.3.0 - 2024
   * Successor for 3.1 & 3.2
 ***
 * Jersey 4.0 - [Jakarta REST 4.0](https://github.com/eclipse-ee4j/jaxrs-api/wiki/Jakarta-REST-4.0-Discussion) compliant release, **2024**
