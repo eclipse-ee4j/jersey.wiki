@@ -7,6 +7,18 @@ We also have some planned future releases:
 * [Planned](#planned)
 
 ### Released 2.x:
+* Jersey 2.41 October 2023
+  * HTTP/2 support with Jetty Client Connector & Jetty Server Container
+  * RFC 6570 support (URI templates in UriBuilder)
+  * New Jersey-micrometer module to support io.micrometer
+  * Jackson 2.15 support + new JacksonFeature.maxStringLength method
+  * Multipart Support in Netty & Jetty Connector
+  * BeanParam Support in ProxyClient module
+  * Netty support for 100-Continue
+  * Default Connector and Netty Connector support ClientProperties.SSL_CONTEXT_SUPPLIER that allows for providing a Supplier<SSLContext> that has a 
+    priority over ClientBuilder#sslContext
+  * Adopted ASM 9.6 (JDK 22) 
+  * Jersey tested with GraalVM 20.0.1
 * Jersey 2.40 June 2023
   * ASM 9.5 (JDK 21 support)
   * Netty Connector supports RequestEntityProcessing.BUFFERED (i.e. not only chunk encoding)
@@ -163,7 +175,18 @@ We also have some planned future releases:
 
 ***
 ### Released 3.0.x:
-* * Jersey 3.0.11 July 2023
+* Jersey 3.0.12 Nov 2023
+  * HTTP/2 support with Jetty Client Connector & Jetty Server Container
+  * RFC 6570 support (URI templates in UriBuilder)
+  * New Jersey-micrometer module to support io.micrometer
+  * Jackson 2.15 support + new JacksonFeature.maxStringLength method
+  * Multipart Support in Netty & Jetty Connector
+  * Netty support for 100-Continue
+  * Default Connector and Netty Connector support ClientProperties.SSL_CONTEXT_SUPPLIER that allows for providing a Supplier<SSLContext> that has a 
+    priority over ClientBuilder#sslContext
+  * Adopted ASM 9.6 (JDK 22) 
+  * Jersey tested with GraalVM 20.0.1
+* Jersey 3.0.11 July 2023
   * ASM 9.5 (JDK 21 support)
   * Netty Connector supports RequestEntityProcessing.BUFFERED (i.e. not only chunk encoding)
   * Allow for choosing the client connector using ClientProperties.CONNECTOR_PROVIDER property. Works also when the property is set using microprofile-config.properties (with org.glassfish.jersey.ext.microprofile:jersey-mp-config & org.eclipse.microprofile.config implementation)
@@ -251,14 +274,14 @@ We also have some planned future releases:
   * Dropped Jackson1 support
 ***
 ### Planned:
-* Jersey 2.41 - September 2023
+* Jersey 2.42 - Jan 2024
   * RFC 6570 implementation for UriBuilder
-* Jersey 3.1.3 - July 2023
-  * Features from 2.40 
-* Jersey 3.0.12 - September 2023
-  * Features from 2.40
+* Jersey 3.1.4 - Nov 2023
+  * Features from 2.41 
+* Jersey 3.0.13 - Jan 2024
+  * Features from 2.42
   * Jakarta EE 9 compatible next iteration
-* Jersey 3.2.0 - Oct 2023
+* Jersey 3.2.0 - Dec 2023
   * JPMS for 3.1.x
 * Jersey 3.3.0 - 2024
   * Successor for 3.1 & 3.2
