@@ -53,6 +53,10 @@ After artifacts are visible in the central it is required to update release note
 Create a PR with the job **create_release_pr** from the <RELEASE_VERSION>-BRANCH into the origin branch (like 2.x, 3.0, 3.1 - depending on the version released).
 **Merge** (**not squash not rebase but purely merge - this keeps the release tag properly referred to in the origin branch**) the PR into the origin branch and delete the <RELEASE_VERSION>-BRANCH branch from the GitHub. 
 
+### Validate release in the Central
+
+Due to the latest events with artifacts indexing (properly updating the ``index.html`` files), it's preferable to make sure all artifacts are really visible in the Central - run the job **validate_release_in_central** and check the generated ``SUMMARY.TXT`` file to really see all artifacts are properly visible in the Central.  
+
 ### Summary
 
 After all those steps are successfully done the Jersey's release can be counted as done. Take a look into Central http://central.maven.org/maven2/org/glassfish/jersey/ to check if everything is on the place (after described delay). Shall be visible and ready to use by community.  
