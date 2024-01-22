@@ -9,4 +9,4 @@ Are used to validate each PR for the usage of Licensed technologies (3d party de
 
 Release Process:
 ----------------
-* [Jenkins Release Process](https://github.com/eclipse-ee4j/jersey/wiki/Jersey-release-job)
+* [Jenkins Release Process](https://github.com/eclipse-ee4j/jersey/wiki/Jersey-EE-8,-9,-and-10-release-process)
