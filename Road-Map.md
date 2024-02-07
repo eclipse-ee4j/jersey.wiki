@@ -121,6 +121,25 @@ We also have some planned future releases:
 * Jersey **2.28** - The initial release, contains updated dependencies and new licenses, **January 2019**.
 ***
 ### Released 3.1.x:
+* Jersey 3.1.5 Dec 2023
+  * Fixed Jetty Connector Provider
+  * Have Jetty 11 modules as well as Jetty 12 modules for both Connector and Container.
+* Jersey 3.1.4 Dec 2023
+  * HTTP/2 support with Jetty Client Connector & Jetty Server Container
+  * RFC 6570 support (URI templates in UriBuilder)
+  * New Jersey-micrometer module to support io.micrometer
+  * Jackson 2.15 support + new JacksonFeature.maxStringLength method
+  * Multipart Support in Netty & Jetty Connector
+  * Netty support for 100-Continue
+  * Default Connector and Netty Connector support ClientProperties.SSL_CONTEXT_SUPPLIER that allows for providing a Supplier<SSLContext> that has a 
+    priority over ClientBuilder#sslContext
+  * Adopted ASM 9.6 (JDK 22) 
+  * Jersey tested with GraalVM 20.0.1
+* Jersey 3.1.3 Jul 2023
+  * ASM 9.5 (JDK 21 support)
+  * Netty Connector supports RequestEntityProcessing.BUFFERED (i.e. not only chunk encoding)
+  * Allow for choosing the client connector using ClientProperties.CONNECTOR_PROVIDER property. Works also when the property is set using microprofile-config.properties (with org.glassfish.jersey.ext.microprofile:jersey-mp-config & org.eclipse.microprofile.config implementation)
+  * ParamConverters #toString() and fromString() do not throw IEA exception by default (unless configured to do so by CommonProprties.PARAM_CONVERTERS_THROW_IAE) to speedup request processing.
 * Jersey 3.1.2 - May 2023
   * Better SNI support, the SNIServerName is set by the user-specified HOST HTTP header
   * For the pure Jersey client, with no Injection points (No @Context and @Inject), HK2 is no longer required
