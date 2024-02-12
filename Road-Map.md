@@ -305,5 +305,5 @@ We also have some planned future releases:
 * Jersey 3.3.0 - 2024
   * Successor for 3.1 & 3.2
 ***
-* Jersey 4.0 - [Jakarta REST 4.0](https://github.com/eclipse-ee4j/jaxrs-api/wiki/Jakarta-REST-4.0-Discussion) compliant release, **2024**
-  * Incompatible with Jakarta REST 3.x
+* Jersey 4.0 - [Jakarta REST 3.2](https://github.com/jakartaee/rest/wiki/Jakarta-REST-4.0-Discussion-(EE-11)) compliant release, **2024**
+  * Might be incompatible 100% with Jersey 3.1 in the sense we may need to move injection-related classes (such as AbstractBinder) to HK2-related packages.
