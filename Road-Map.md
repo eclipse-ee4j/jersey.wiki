@@ -133,7 +133,7 @@ We also have some planned future releases:
   * Spring 5 module
 * Jersey **2.28** - The initial release, contains updated dependencies and new licenses, **January 2019**.
 ***
-### Released 4.0
+### Released 4.0.x
 * Jersey 4.0.0-M1
   * Jakarta REST 4.0 compatible (certified Jakarta REST compatibility)
   * Dropped support of SimpleFramework container, Apache 4 Client connector, Jetty 11
