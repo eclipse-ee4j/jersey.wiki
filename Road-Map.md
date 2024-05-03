@@ -2,11 +2,24 @@ The following branches are currently being developed:
 * [Jersey 2.x](#released-2x) (EE8 - javax compatible) 
 * [Jersey 3.0.x](#released-30x) (Jakarta EE9 compatible)
 * [Jersey 3.1.x](#released-31x) (Jakarta EE10 compatible)
+* [Jersey 4.0.x](#released-40x) (Jakarta EE11 compatible)
 
 We also have some planned future releases:
 * [Planned](#planned)
 
 ### Released 2.x:
+* Jersey 2.43 May 2024
+  * ASM 9.7 (JDK 23 support)
+  * Jersey-micrometer module better supports client errors
+  * Fix support of HK2 Factories
+  * Can turn off SNIHostName - support for Domain Fronting
+  * Add the ability to configure the queue capacity for ChunkedOutput
+* Jersey 2.42 March 2024
+  * Futures from async client requests can be canceled - it is propagated to the connectors, and it impacts the long-running async requests. 
+  * ExceptionMappers can be prioritized based on their @Priority values
+  * Adopted Jackson 16 (additional StreamReadConstraints)
+  * Multipart ContentDisposition file name is encoded to prevent file executions
+  * Jersey SslConfigurator accepts KeyStore and Trustore as an URI
 * Jersey 2.41 October 2023
   * HTTP/2 support with Jetty Client Connector & Jetty Server Container
   * RFC 6570 support (URI templates in UriBuilder)
@@ -120,7 +133,22 @@ We also have some planned future releases:
   * Spring 5 module
 * Jersey **2.28** - The initial release, contains updated dependencies and new licenses, **January 2019**.
 ***
+### Released 4.0
+* Jersey 4.0.0-M1
+  * Jakarta REST 4.0 compatible (certified Jakarta REST compatibility)
+  * Dropped support of SimpleFramework container, Apache 4 Client connector, Jetty 11
+  * Move AbstractBinder to HK2 module
+  * new UriInfo#getMatchedResourceTemplate and ExtendedUriInfo#getMatchedResourceTemplates methods.  
+***
 ### Released 3.1.x:
+* Jersey 3.1.6 April 2024
+  * ASM 9.7 - support for JDK 23
+  * Futures from async client requests can be canceled - it is propagated to the connectors, and it impacts the long-running async requests. 
+  * ExceptionMappers can be prioritized based on their @Priority values
+  * Adopted Jackson 16 (additional StreamReadConstraints)
+  * Multipart ContentDisposition file name is encoded to prevent file executions
+  * Jersey SslConfigurator accepts KeyStore and Trustore as an URI
+  * ProxyClient - Adding support for private fields in `@BeanParam`
 * Jersey 3.1.5 Dec 2023
   * Fixed Jetty Connector Provider
   * Have Jetty 11 modules as well as Jetty 12 modules for both Connector and Container.
@@ -194,6 +222,12 @@ We also have some planned future releases:
 
 ***
 ### Released 3.0.x:
+* Jersey 3.0.13 March 2024
+  * Futures from async client requests can be canceled - it is propagated to the connectors, and it impacts the long-running async requests. 
+  * ExceptionMappers can be prioritized based on their @Priority values
+  * Adopted Jackson 16 (additional StreamReadConstraints)
+  * Multipart ContentDisposition file name is encoded to prevent file executions
+  * Jersey SslConfigurator accepts KeyStore and Trustore as an URI
 * Jersey 3.0.12 Nov 2023
   * HTTP/2 support with Jetty Client Connector & Jetty Server Container
   * RFC 6570 support (URI templates in UriBuilder)
@@ -293,17 +327,16 @@ We also have some planned future releases:
   * Dropped Jackson1 support
 ***
 ### Planned:
-* Jersey 2.42 - Jan 2024
-  * RFC 6570 implementation for UriBuilder
-* Jersey 3.1.4 - Nov 2023
-  * Features from 2.41 
-* Jersey 3.0.13 - Jan 2024
-  * Features from 2.42
+* Jersey 2.44 - June 2024
+  * Fixes
+* Jersey 3.1.8 - July 2024
+  * Features from 2.44 
+  * Jakarta EE 10 compatible next iteration
+* Jersey 3.0.15 - June 2024
+  * Features from 2.44
   * Jakarta EE 9 compatible next iteration
-* Jersey 3.2.0 - Dec 2023
+* Jersey 3.5.0 - June 2023
   * JPMS for 3.1.x
-* Jersey 3.3.0 - 2024
-  * Successor for 3.1 & 3.2
 ***
 * Jersey 4.0 - [Jakarta REST 3.2](https://github.com/jakartaee/rest/wiki/Jakarta-REST-4.0-Discussion-(EE-11)) compliant release, **2024**
   * Might be incompatible 100% with Jersey 3.1 in the sense we may need to move injection-related classes (such as AbstractBinder) to HK2-related packages.
