@@ -141,6 +141,14 @@ We also have some planned future releases:
   * new UriInfo#getMatchedResourceTemplate and ExtendedUriInfo#getMatchedResourceTemplates methods.  
 ***
 ### Released 3.1.x:
+* Jersey 3.1.7, May 2023
+  * ASM 9.7 (JDK 23 support)
+  * Jersey-micrometer module better supports client errors
+  * Fix support of HK2 Factories
+  * Can turn off SNIHostName - support for Domain Fronting
+  * Add the ability to configure the queue capacity for ChunkedOutput
+  * Allow to limit the number of Enity Parts in Multipart messages
+  * Allow to turn on virtual threads in the Executor Services 
 * Jersey 3.1.6 April 2024
   * ASM 9.7 - support for JDK 23
   * Futures from async client requests can be canceled - it is propagated to the connectors, and it impacts the long-running async requests. 
@@ -222,6 +230,14 @@ We also have some planned future releases:
 
 ***
 ### Released 3.0.x:
+* Jersey 3.0.14 May 2024
+  * ASM 9.7 (JDK 23 support)
+  * Jersey-micrometer module better supports client errors
+  * Fix support of HK2 Factories
+  * Can turn off SNIHostName - support for Domain Fronting
+  * Add the ability to configure the queue capacity for ChunkedOutput
+  * Allow to limit the number of Enity Parts in Multipart messages
+  * Allow to turn on virtual threads in the Executor Services 
 * Jersey 3.0.13 March 2024
   * Futures from async client requests can be canceled - it is propagated to the connectors, and it impacts the long-running async requests. 
   * ExceptionMappers can be prioritized based on their @Priority values
