@@ -8,6 +8,26 @@ We also have some planned future releases:
 * [Planned](#planned)
 
 ### Released 2.x:
+* Jersey 2.44 July 2024
+  * Allow long content length in the JDK connector
+  * Allow having multiple annotations for multipart endpoint with @FormDataParam in any order
+  * Remove synchronized from Apache stream wrappers
+  * Document Multipart Configuration
+  * Refactoring Maven Artifacts to improve new projects creation
+  * Support for Virtual Threads in Executor Services
+  * MAX_HEADER_SIZE for the Netty connector
+  * Unify the SniConfigurator with other branches
+  * update Jackson to 2.17.1
+  * prevent calling ServletRequest#getInputStream if FILTER_FORWARD_ON_404
+  * Support missing Content-Length header
+  * Prevent blowing connection numbers for reoccurring SSLContextFatories
+  * Better explanation of missing jersey-hk2 module consequences.
+  * Wrap call of deprecated HttpServletResponse#setStatus into try-catch
+  * Support Multipart with Buffered Entity and Netty Connector
+  * Prevent NPE in micrometer when there is no response & 404
+  * Last-Modified header is garbled when accessing wadl document on the Japanese locale
+  * Allow ChunkedInput#close to close the underlying stream
+  * Propagate WebApplicationException from SseEventSource to the provided error handler
 * Jersey 2.43 May 2024
   * ASM 9.7 (JDK 23 support)
   * Jersey-micrometer module better supports client errors
@@ -141,7 +161,27 @@ We also have some planned future releases:
   * new UriInfo#getMatchedResourceTemplate and ExtendedUriInfo#getMatchedResourceTemplates methods.  
 ***
 ### Released 3.1.x:
-* Jersey 3.1.7, May 2023
+* Jersey 3.1.8, July 2024
+  * Allow long content length in the JDK connector
+  * Allow having multiple annotations for multipart endpoint with @FormDataParam in any order
+  * Remove synchronized from Apache stream wrappers
+  * Document Multipart Configuration
+  * Refactoring Maven Artifacts to improve new projects creation
+  * Support for Virtual Threads in Executor Services
+  * MAX_HEADER_SIZE for the Netty connector
+  * Unify the SniConfigurator with other branches
+  * update Jackson to 2.17.1
+  * prevent calling ServletRequest#getInputStream if FILTER_FORWARD_ON_404
+  * Support missing Content-Length header
+  * Prevent blowing connection numbers for reoccurring SSLContextFatories
+  * Better explanation of missing jersey-hk2 module consequences.
+  * Wrap call of deprecated HttpServletResponse#setStatus into try-catch
+  * Support Multipart with Buffered Entity and Netty Connector
+  * Prevent NPE in micrometer when there is no response & 404
+  * Last-Modified header is garbled when accessing wadl document on the Japanese locale
+  * Allow ChunkedInput#close to close the underlying stream
+  * Propagate WebApplicationException from SseEventSource to the provided error handler
+* Jersey 3.1.7, May 2024
   * ASM 9.7 (JDK 23 support)
   * Jersey-micrometer module better supports client errors
   * Fix support of HK2 Factories
@@ -230,6 +270,26 @@ We also have some planned future releases:
 
 ***
 ### Released 3.0.x:
+* Jersey 3.0.15 July 2024
+  * Allow long content length in the JDK connector
+  * Allow having multiple annotations for multipart endpoint with @FormDataParam in any order
+  * Remove synchronized from Apache stream wrappers
+  * Document Multipart Configuration
+  * Refactoring Maven Artifacts to improve new projects creation
+  * Support for Virtual Threads in Executor Services
+  * MAX_HEADER_SIZE for the Netty connector
+  * Unify the SniConfigurator with other branches
+  * update Jackson to 2.17.1
+  * prevent calling ServletRequest#getInputStream if FILTER_FORWARD_ON_404
+  * Support missing Content-Length header
+  * Prevent blowing connection numbers for reoccurring SSLContextFatories
+  * Better explanation of missing jersey-hk2 module consequences.
+  * Wrap call of deprecated HttpServletResponse#setStatus into try-catch
+  * Support Multipart with Buffered Entity and Netty Connector
+  * Prevent NPE in micrometer when there is no response & 404
+  * Last-Modified header is garbled when accessing wadl document on the Japanese locale
+  * Allow ChunkedInput#close to close the underlying stream
+  * Propagate WebApplicationException from SseEventSource to the provided error handler
 * Jersey 3.0.14 May 2024
   * ASM 9.7 (JDK 23 support)
   * Jersey-micrometer module better supports client errors
