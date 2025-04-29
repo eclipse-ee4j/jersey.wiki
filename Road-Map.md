@@ -162,7 +162,9 @@ We also have some planned future releases:
 * Jersey **2.28** - The initial release, contains updated dependencies and new licenses, **January 2019**.
 ***
 ### Released 4.0.x
-* Jersey 4.0.0-M1
+* Jersey 4.0.0-M2 Jan 2025
+  * Updates from 3.1.10
+* Jersey 4.0.0-M1 March 2024
   * Jakarta REST 4.0 compatible (certified Jakarta REST compatibility)
   * Dropped support of SimpleFramework container, Apache 4 Client connector, Jetty 11
   * Move AbstractBinder to HK2 module
