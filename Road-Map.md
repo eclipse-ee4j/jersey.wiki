@@ -8,12 +8,20 @@ We also have some planned future releases:
 * [Planned](#planned)
 
 ### Released 2.x:
+* Jersey 2.46 December 2024
+  * Adopt ASM 9.7.1 - for JDK 24 support
+  * Adopt Jackson 2.18 + ability to configure Jackson's JaxRSFeature with the Jersey DefaultJacksonJaxbJsonProvider
+  * Improved Netty Connector capabilities
+  * Improved memory handling
+  * Tested with JDK 24
+* Jersey 2.45 August 2024
+  * Allow to disable the JSON-B provider using JVM variables
 * Jersey 2.44 July 2024
   * Allow long content length in the JDK connector
   * Allow having multiple annotations for multipart endpoint with @FormDataParam in any order
   * Remove synchronized from Apache stream wrappers
   * Document Multipart Configuration
-  * Refactoring Maven Artifacts to improve new projects creation
+  * Refactoring Maven Artifacts to improve new project creations
   * Support for Virtual Threads in Executor Services
   * MAX_HEADER_SIZE for the Netty connector
   * Unify the SniConfigurator with other branches
@@ -39,7 +47,7 @@ We also have some planned future releases:
   * ExceptionMappers can be prioritized based on their @Priority values
   * Adopted Jackson 16 (additional StreamReadConstraints)
   * Multipart ContentDisposition file name is encoded to prevent file executions
-  * Jersey SslConfigurator accepts KeyStore and Trustore as an URI
+  * Jersey SslConfigurator accepts KeyStore and TrustStore as an URI
 * Jersey 2.41 October 2023
   * HTTP/2 support with Jetty Client Connector & Jetty Server Container
   * RFC 6570 support (URI templates in UriBuilder)
@@ -161,6 +169,13 @@ We also have some planned future releases:
   * new UriInfo#getMatchedResourceTemplate and ExtendedUriInfo#getMatchedResourceTemplates methods.  
 ***
 ### Released 3.1.x:
+* Jersey 3.1.10 - January 2025
+  * Adopt ASM 9.7.1 - for JDK 24 support
+  * Adopt Jackson 2.18 + ability to configure Jackson's JaxRSFeature with the Jersey DefaultJacksonJaxbJsonProvider
+  * Improved Netty Connector capabilities
+  * Improved memory handling  
+* Jersey 3.1.9, October 2024
+  * Allow to disable the JSON-B provider using JVM variables
 * Jersey 3.1.8, July 2024
   * Allow long content length in the JDK connector
   * Allow having multiple annotations for multipart endpoint with @FormDataParam in any order
@@ -270,6 +285,13 @@ We also have some planned future releases:
 
 ***
 ### Released 3.0.x:
+* Jersey 3.0.17 December 2024
+  * Adopt ASM 9.7.1 - for JDK 24 support
+  * Adopt Jackson 2.18 + ability to configure Jackson's JaxRSFeature with the Jersey DefaultJacksonJaxbJsonProvider
+  * Improved Netty Connector capabilities
+  * Improved memory handling  
+* Jersey 3.0.16 October 2024
+  * Allow to disable the JSON-B provider using JVM variables
 * Jersey 3.0.15 July 2024
   * Allow long content length in the JDK connector
   * Allow having multiple annotations for multipart endpoint with @FormDataParam in any order
@@ -403,15 +425,23 @@ We also have some planned future releases:
   * Dropped Jackson1 support
 ***
 ### Planned:
-* Jersey 2.44 - June 2024
+* Jersey 2.47 - May 2025
+  * ASM 9.8
+  * Netty Connector improvements
   * Fixes
-* Jersey 3.1.8 - July 2024
-  * Features from 2.44 
+* Jersey 3.1.11 - May 2025
+  * Features from 2.44
   * Jakarta EE 10 compatible next iteration
-* Jersey 3.0.15 - June 2024
+  * Support Microprofile REST Client 4.0 as well as 3.0
+  * Possibility to use a standalone Helidon Web Server for Jersey - Helidon container
+* Jersey 3.0.17 - May 2025
   * Features from 2.44
   * Jakarta EE 9 compatible next iteration
-* Jersey 3.5.0 - June 2023
+* Jersey 4.0.0-M3 - May 2025
+  * Jakarta EE 11 compatible
+  * Incompatible 100% with Jersey 3.1 in the sense that we move injection-related classes (such as AbstractBinder) to HK2-related packages.
+  * No JPMS, yet
+* Jersey 4.0.0 June 2025
   * JPMS for 3.1.x
 ***
 * Jersey 4.0 - [Jakarta REST 4.0](https://github.com/jakartaee/rest/wiki/Jakarta-REST-4.0-Discussion-(EE-11)) compliant release, **2024**
