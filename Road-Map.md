@@ -176,6 +176,11 @@ We also have some planned future releases:
   * new UriInfo#getMatchedResourceTemplate and ExtendedUriInfo#getMatchedResourceTemplates methods.  
 ***
 ### Released 3.1.x:
+* Jersey 3.1.11 - August 2025
+  * Features from 2.44
+  * Jakarta EE 10 compatible next iteration
+  * Support Microprofile REST Client 4.0 as well as 3.0
+  * Possibility to use a standalone Helidon Web Server for Jersey - Helidon container
 * Jersey 3.1.10 - January 2025
   * Adopt ASM 9.7.1 - for JDK 24 support
   * Adopt Jackson 2.18 + ability to configure Jackson's JaxRSFeature with the Jersey DefaultJacksonJaxbJsonProvider
@@ -432,11 +437,6 @@ We also have some planned future releases:
   * Dropped Jackson1 support
 ***
 ### Planned:
-* Jersey 3.1.11 - May 2025
-  * Features from 2.44
-  * Jakarta EE 10 compatible next iteration
-  * Support Microprofile REST Client 4.0 as well as 3.0
-  * Possibility to use a standalone Helidon Web Server for Jersey - Helidon container
 * Jersey 3.0.17 - May 2025
   * Features from 2.44
   * Jakarta EE 9 compatible next iteration
