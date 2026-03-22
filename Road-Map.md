@@ -167,6 +167,17 @@ We also have some planned future releases:
 * Jersey **2.28** - The initial release, contains updated dependencies and new licenses, **January 2019**.
 ***
 ### Released 4.0.x
+* Jersey 4.0.2 January 2026
+* Jersey 4.0.1 January 2026
+* Jersey 4.0.1-M1 January 2026
+* Jersey 4.0.0 November 2025
+  * JPMS for 3.1.x
+  * [Jakarta REST 4.0](https://github.com/jakartaee/rest/wiki/Jakarta-REST-4.0-Discussion-(EE-11)) compliant release
+* Jersey 4.0.0-M4 September 2025
+* Jersey 4.0.0-M3 August 2025
+  * Jakarta EE 11 compatible
+  * Incompatible 100% with Jersey 3.1 in the sense that we move injection-related classes (such as AbstractBinder) to HK2-related packages.
+  * No JPMS, yet
 * Jersey 4.0.0-M2 Jan 2025
   * Updates from 3.1.10
 * Jersey 4.0.0-M1 March 2024
@@ -441,12 +452,4 @@ We also have some planned future releases:
   * Dropped Jackson1 support
 ***
 ### Planned:
-* Jersey 4.0.0-M3 - May 2025
-  * Jakarta EE 11 compatible
-  * Incompatible 100% with Jersey 3.1 in the sense that we move injection-related classes (such as AbstractBinder) to HK2-related packages.
-  * No JPMS, yet
-* Jersey 4.0.0 June 2025
-  * JPMS for 3.1.x
-***
-* Jersey 4.0 - [Jakarta REST 4.0](https://github.com/jakartaee/rest/wiki/Jakarta-REST-4.0-Discussion-(EE-11)) compliant release, **2024**
-  * incompatible 100% with Jersey 3.1 in the sense we may need to move injection-related classes (such as AbstractBinder) to HK2-related packages.
+* TBD
