@@ -8,6 +8,11 @@ We also have some planned future releases:
 * [Planned](#planned)
 
 ### Released 2.x:
+* Jersey 2.48 March 2026
+* Jersey 2.47 June 2025
+  * ASM 9.8
+  * Netty Connector improvements
+  * Fixes
 * Jersey 2.46 December 2024
   * Adopt ASM 9.7.1 - for JDK 24 support
   * Adopt Jackson 2.18 + ability to configure Jackson's JaxRSFeature with the Jersey DefaultJacksonJaxbJsonProvider
@@ -427,10 +432,6 @@ We also have some planned future releases:
   * Dropped Jackson1 support
 ***
 ### Planned:
-* Jersey 2.47 - May 2025
-  * ASM 9.8
-  * Netty Connector improvements
-  * Fixes
 * Jersey 3.1.11 - May 2025
   * Features from 2.44
   * Jakarta EE 10 compatible next iteration
