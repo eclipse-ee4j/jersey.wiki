@@ -297,6 +297,10 @@ We also have some planned future releases:
 
 ***
 ### Released 3.0.x:
+* Jersey 3.0.18 June 2025
+  * Features from 2.44
+  * Jakarta EE 9 compatible next iteration
+
 * Jersey 3.0.17 December 2024
   * Adopt ASM 9.7.1 - for JDK 24 support
   * Adopt Jackson 2.18 + ability to configure Jackson's JaxRSFeature with the Jersey DefaultJacksonJaxbJsonProvider
@@ -437,9 +441,6 @@ We also have some planned future releases:
   * Dropped Jackson1 support
 ***
 ### Planned:
-* Jersey 3.0.17 - May 2025
-  * Features from 2.44
-  * Jakarta EE 9 compatible next iteration
 * Jersey 4.0.0-M3 - May 2025
   * Jakarta EE 11 compatible
   * Incompatible 100% with Jersey 3.1 in the sense that we move injection-related classes (such as AbstractBinder) to HK2-related packages.
