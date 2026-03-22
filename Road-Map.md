@@ -3,6 +3,7 @@ The following branches are currently being developed:
 * [Jersey 3.0.x](#released-30x) (Jakarta EE9 compatible)
 * [Jersey 3.1.x](#released-31x) (Jakarta EE10 compatible)
 * [Jersey 4.0.x](#released-40x) (Jakarta EE11 compatible)
+* [Jersey 5.0.x](#released-50x) (Jakarta EE12 compatible)
 
 We also have some planned future releases:
 * [Planned](#planned)
@@ -165,6 +166,9 @@ We also have some planned future releases:
   * Possibility to use HK2 AbstractBinder again
   * Spring 5 module
 * Jersey **2.28** - The initial release, contains updated dependencies and new licenses, **January 2019**.
+***
+### Release 5.0.x
+* Jersey 5.0.0-M1 March 2026
 ***
 ### Released 4.0.x
 * Jersey 4.0.2 January 2026
