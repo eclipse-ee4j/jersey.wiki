@@ -167,7 +167,7 @@ We also have some planned future releases:
   * Spring 5 module
 * Jersey **2.28** - The initial release, contains updated dependencies and new licenses, **January 2019**.
 ***
-### Release 5.0.x
+### Released 5.0.x
 * Jersey 5.0.0-M1 March 2026
 ***
 ### Released 4.0.x
